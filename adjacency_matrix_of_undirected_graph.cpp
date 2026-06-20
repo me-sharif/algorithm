@@ -16,7 +16,7 @@ int main(){
 
    //  }
    // }
-memset(adj_mat,0,sizeof(adj_mat));
+memset(adj_mat,5,sizeof(adj_mat));
  for(int i=0;i<n;i++)
    {
     for(int j=0;j<n;j++)
